@@ -33,7 +33,7 @@ Python | SQL | PySpark | Apache Spark | AWS | S3 | Glue | Lambda | EMR | Athena 
 Expandindo meus conhecimentos em Inteligência Artificial, Machine Learning e Engenharia de IA, conectando o universo dos dados às novas possibilidades da inteligência artificial.
 
 
-###🏆 Conquistas
+### 🏆 Conquistas
 - 🥉 3º lugar no Hackathon PoD Academy 2024 – Projeto Credit Scoring.
 - 📚 Coautora do livro Elas na Tecnologia – Volume 4, capítulo "Por que não eu?".
 
