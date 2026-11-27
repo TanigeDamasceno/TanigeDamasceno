@@ -24,7 +24,8 @@ Sou apaixonada por tecnologia e por transformar dados em soluções inteligentes
 
 - Aplicação de boas práticas de qualidade, organização e processamento de dados.
 
-###🛠️ Tecnologias e Ferramentas
+
+### 🛠️ Tecnologias e Ferramentas
 
 Python | SQL | PySpark | Apache Spark | AWS | S3 | Glue | Lambda | EMR | Athena | Apache Airflow | Git | GitHub
 
