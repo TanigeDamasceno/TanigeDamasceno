@@ -1,7 +1,7 @@
 ## 👋 Olá! Eu sou **Tanige Damasceno**
 ## 📊 Engenheira de Dados
 
-Bem-vinda(o) ao meu perfil! Aqui você encontrará projetos focados em **Data Engineering** e, em breve, **Inteligência Artificial (IA)*.. 
+Bem-vinda(o) ao meu perfil! Aqui você encontrará projetos focados em **Data Engineering** e, em breve, **Inteligência Artificial (IA)**.. 
 Sou apaixonada por tecnologia e por transformar dados em soluções inteligentes que geram valor para os negócios! 🚀
 
 ### Experiência Profissional
